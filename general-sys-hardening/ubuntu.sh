@@ -23,7 +23,7 @@ echo "[+] Configure SSH on port 9001 and harden..."
 sed -i 's/#Port 22/Port 9001/' /etc/ssh/sshd_config
 sed -i 's/#PermitRootLogin yes/PermitRootLogin no/' /etc/ssh/sshd_config
 sed -i 's/#PasswordAuthentication yes/PasswordAuthentication no/' /etc/ssh/sshd_config
-systemctl restart sshd
+systemctl restart ssh
 
 echo "[+] Configure Fail2Ban..."
 cat <<EOF > /etc/fail2ban/jail.local
